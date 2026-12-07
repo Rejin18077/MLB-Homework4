@@ -1,5 +1,5 @@
-GitHub: <your repository link>
-Commit: <your pushed commit hash>
+GitHub: https://github.com/Rejin18077/MLB-Homework4
+Commit: 242b763414ddc0831e383ccc83e24f5f69672673
 
 ## 1. What AUC measures
 
